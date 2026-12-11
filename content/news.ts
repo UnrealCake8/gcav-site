@@ -25,6 +25,20 @@ export type NewsPost = {
 
 export const news: NewsPost[] = [
   {
+    slug: "gca-online-release-date",
+    title: "GCA Online releases June 29, 2027",
+    date: "2026-12-11",
+    category: "Announcement",
+    excerpt: "Grand Chamak Auto Online is coming June 29, 2027.",
+    featured: true,
+    body: [
+      {
+        type: "paragraph",
+        text: "Grand Chamak Auto Online will release on June 29, 2027.",
+      },
+    ],
+  },
+  {
     slug: "welcome",
     title: "Welcome to our News Page!",
     date: "2026-08-17",
